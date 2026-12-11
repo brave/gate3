@@ -29,7 +29,7 @@ exclude-newer = "3 days"
 [dependency-groups]
 dev = [
     "ruff==0.15.20",
-    "ty==0.0.89",
+    "ty==0.0.115",
     "pytest==9.2.0",
     "pytest-asyncio==1.4.0",
     "pytest-cov==7.1.0",
